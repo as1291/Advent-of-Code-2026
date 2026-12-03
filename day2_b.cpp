@@ -15,8 +15,6 @@ int colorIndex(char c) {
 }
 
 int main() {
-    std::ios::sync_with_stdio(false);
-    std::cin.tie(nullptr);
 
     long long totalDistance = 0;
     // int curr = 0; 
